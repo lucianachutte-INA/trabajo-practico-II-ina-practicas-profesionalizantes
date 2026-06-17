@@ -24,3 +24,13 @@ else:
     salida = 0
 
 print('¿Lograste la beca? ', salida)
+
+# Usando Sigmoide - Probabilidad
+print('\n--- Utilizando la Función Sigmoide ---')
+import math
+
+def sigmoid(valor):
+    return 1 / (1 + math.exp(-valor))
+
+probabilidad = sigmoid(resultado)
+print("Probabilidad obtenida:", probabilidad)
