@@ -34,3 +34,26 @@ def sigmoid(valor):
 
 probabilidad = sigmoid(resultado)
 print("Probabilidad obtenida:", probabilidad)
+
+# Dos neuronas trabajando juntas (Capas ocultas)
+print('\n--- Agregando capas ocultas ---')
+n1 = (nota * 0.7 + ingles * 0.3)
+n2 = (proyectos * 0.8 + ingles * 0.2)
+
+print('Neurona 1 (Académica):', n1)
+print('Neurona 2 (Proyectos e Inglés):', n2)
+
+# Agregar una neurona de salida
+neuronaSalida = (n1 * 0.6 + n2 * 0.4)
+print('Resultado final de la red:', neuronaSalida)
+
+# Aplicando la función de activación ReLU
+print('\n--- Aplicando la función ReLU ---')
+def relu(valor):
+    return max(0, valor)
+
+n3 = relu(nota * 0.7 + ingles * 0.3)
+n4 = relu(proyectos * 0.8 + ingles * 0.2)
+
+salidaRelu = relu(n3 * 0.6 + n4 * 0.4)
+print("Salida final con ReLU:", salidaRelu)
